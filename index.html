@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angie's Flowers</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="images//fav-icon.png" />
+
+    <!-- Poppins font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- main -->
+    <section id="main">
+        <!-- header -->
+        <header>
+            <!-- btn -->
+            <input type="checkbox" class="menu-btn" id="menu-btn" />
+
+            <label for="menu-btn" class="menu-icon">
+                <span class="nav-icon"></span>
+            </label>
+
+            <!-- header top -->
+            <div class="header-top">
+                <!-- location -->
+                <div class="nav-location">
+                    <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <circle cx="12" cy="10" r="3" />
+                            <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z" />
+                        </svg>Locate Store</a>
+                </div>
+
+                <!-- logo -->
+                <a href="#" class="logo">
+                    <img src="images/log2.png" alt="Angie's Flowers">
+                </a>
+
+                <!-- nav-btns -->
+                <div class="nav-btns">
+                    <!-- search -->
+                    <a href="javascript:void(0);" class="nav-search">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </a>
+                    <!-- user -->
+                    <a href="javascript:void(0);" class="nav-user">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
+                    <!-- cart -->
+                    <a href="#" class="nav-cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="10" cy="20.5" r="1" />
+                            <circle cx="18" cy="20.5" r="1" />
+                            <path d="M2.5 2.5h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6l1.6-8.4H7.1" />
+                        </svg>
+                        <span>0</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- navigation -->
+            <div class="navigation">
+                <!-- menu -->
+                <ul class="menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Category</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li>
+                        <a href="#">Popular</a>
+                        <span class="nav-label">Hot Offers</span>
+                    </li>
+                    <li><a href="#">Recent</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Hero content -->
+        <div class="main-content">
+            <!-- text -->
+            <div class="main-content-text">
+                <strong>Collection</strong>
+                <h1>Rich<br /> Collection of Flowers</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam exercitationem </p>
+                <a href="#">Shop Now</a>
+            </div>
+            <!-- img -->
+            <div class="main-content-img">
+                <img src="images/model.png" alt="model">
+            </div>
+        </div>
+    </section>
+
+    <!-- search -->
+    <div class="search-bar">
+        <form class="search-input">
+            <input type="text" name="search" placeholder="Search for product" />
+            <!-- cancel button -->
+            <a href="javascript:void(0);" class="search-cancel">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </a>
+        </form>
+    </div>
+
+    <!-- category -->
+    <section id="category">
+        <!-- box1 -->
+        <a href="#" class="category-box">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/c1.png" alt="Annual Flower">
+            </div>
+            <!-- text -->
+            <strong>Annual Flower</strong>
+        </a>
+
+        <!-- box2 -->
+        <a href="#" class="category-box">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/c2.png" alt="Perenial Flower">
+            </div>
+            <!-- text -->
+            <strong>Perennial Flower</strong>
+        </a>
+
+        <!-- box3 -->
+        <a href="#" class="category-box">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/c3.png" alt="Biennial Flower">
+            </div>
+            <!-- text -->
+            <strong>Biennial Flower</strong>
+        </a>
+
+        <!-- box4 -->
+        <a href="#" class="category-box">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/c4.png" alt="Rose Flower">
+            </div>
+            <!-- text -->
+            <strong>Rose Flower</strong>
+        </a>
+
+        <!-- box5 -->
+        <a href="#" class="category-box">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/c5.png" alt="SunFlower Flower">
+            </div>
+            <!-- text -->
+            <strong>SunFlower Flower</strong>
+        </a>
+
+        <!-- box6 -->
+        <a href="#" class="category-box">
+            <!-- img -->
+            <div class="category-box-img">
+                <img src="images/c6.png" alt="Hydrangea">
+            </div>
+            <!-- text -->
+            <strong>Hydrangea</strong>
+        </a>
+    </section>
+
+    <!-- popular -->
+    <section id="popular">
+        <!-- heading -->
+        <h2>Popular Flowers</h2>
+
+        <!-- container -->
+        <div class="popular-dress-container">
+            <!-- product container -->
+            <div class="popular-product-container">
+
+                <!-- box -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p1.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box2 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p2.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box3 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p3.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box4 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p4.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box5 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p5.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box6 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p6.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box7 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p1.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+                <!-- box8 -->
+                <div class="product-box">
+                    <!-- img -->
+                    <a href="#" class="product-box-img">
+                        <img src="images/p2.png" alt="Product" />
+                        <span>New</span>
+                    </a>
+                    <!-- text -->
+                    <div class="product-box-text">
+                        <a href="#" class="product-text-title">Flower 1</a>
+                        <span>KES.1500</span>
+                        <a href="#" class="product-cart-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M6 2L3 6v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3.8 6h16.4M16 10a4 4 0 1 1-8 0" />
+                            </svg>
+                            Add To Cart
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <!-- company-box -->
+            <div class="footer-company-box">
+                <!-- logo -->
+                <a href="#" class="footer-logo">
+                    <img src="images/log2.png" alt="logo" />
+                </a>
+                <!-- details -->
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid, ipsum.</p>
+                <!-- socials -->
+                <div class="footer-social">
+                    <!-- facebook -->
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                        </svg>
+                    </a>
+                    <!-- tiktok -->
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M22.5 9.84202C20.4357 9.84696 18.4221 9.20321 16.7435 8.00171V16.3813C16.7429 17.9333 16.2685 19.4482 15.3838 20.7233C14.499 21.9984 13.246 22.973 11.7923 23.5168C10.3387 24.0606 8.75362 24.1477 7.24914 23.7664C5.74466 23.3851 4.39245 22.5536 3.37333 21.383C2.3542 20.2125 1.71674 18.7587 1.54617 17.2161C1.3756 15.6735 1.68007 14.1156 2.41884 12.7507C3.15762 11.3858 4.2955 10.279 5.68034 9.57823C7.06517 8.87746 8.63095 8.61616 10.1683 8.82927V13.0439C9.4648 12.8227 8.70938 12.8293 8.0099 13.063C7.31041 13.2966 6.70265 13.7453 6.2734 14.345C5.84415 14.9446 5.61536 15.6646 5.6197 16.402C5.62404 17.1395 5.8613 17.8567 6.29759 18.4512C6.73387 19.0458 7.34688 19.4873 8.04906 19.7127C8.75125 19.9381 9.5067 19.9359 10.2075 19.7063C10.9084 19.4768 11.5188 19.0316 11.9515 18.4345C12.3843 17.8374 12.6173 17.1188 12.6173 16.3813V0H16.7435C16.7406 0.348435 16.7698 0.696395 16.8307 1.03948V1.03948C16.9741 1.80537 17.2722 2.53396 17.7068 3.18068C18.1415 3.8274 18.7035 4.37867 19.3585 4.80075C20.2903 5.41688 21.3829 5.74528 22.5 5.74505V9.84202Z" />
+                        </svg>
+                    </a>
+                    <!-- instagram -->
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M16.98 0a6.9 6.9 0 0 1 5.08 1.98A6.94 6.94 0 0 1 24 7.02v9.96c0 2.08-.68 3.87-1.98 5.13A7.14 7.14 0 0 1 16.94 24H7.06a7.06 7.06 0 0 1-5.03-1.89A6.96 6.96 0 0 1 0 16.94V7.02C0 2.8 2.8 0 7.02 0h9.96zm.05 2.23H7.06c-1.45 0-2.7.43-3.53 1.25a4.82 4.82 0 0 0-1.3 3.54v9.92c0 1.5.43 2.7 1.3 3.58a5 5 0 0 0 3.53 1.25h9.88a5 5 0 0 0 3.53-1.25 4.73 4.73 0 0 0 1.4-3.54V7.02a5 5 0 0 0-1.3-3.49 4.82 4.82 0 0 0-3.54-1.3zM12 5.76c3.39 0 6.2 2.8 6.2 6.2a6.2 6.2 0 0 1-12.4 0 6.2 6.2 0 0 1 6.2-6.2zm0 2.22a3.99 3.99 0 0 0-3.97 3.97A3.99 3.99 0 0 0 12 15.92a3.99 3.99 0 0 0 3.97-3.97A3.99 3.99 0 0 0 12 7.98zm6.44-3.77a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8z" />
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- links -->
+            <div class="footer-link-box">
+                <strong>Main Links</strong>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Category</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Popular</a></li>
+                </ul>
+            </div>
+
+            <!-- links -->
+            <div class="footer-link-box">
+                <strong>Social Links</strong>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- bottom -->
+        <div class="footer-bottom">
+            <span>Made By Emmanuel</span>
+            <span>@ Copyright 2025 - Emmanuel</span>
+        </div>
+    </footer>
+
+
+    <!-- script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // for search
+            document.addEventListener('click', function (event) {
+                if (event.target.closest('.nav-search')) {
+                    document.querySelector('.search-bar').classList.add('search-bar-active');
+                }
+                else if (event.target.closest('.search-cancel')) {
+                    document.querySelector('.search-bar').classList.remove('search-bar-active');
+                }
+            })
+
+            // Fixed header
+            const header = document.querySelector('header');
+            let lastScrolly = window.scrolly;
+
+            window.addEventListener('scroll', function () {
+                const currentScrolly = window.scrollY;
+
+                // check if at the top
+                if (currentScrolly === 0) {
+                    header.classList.remove('header-fix');
+                }
+                else if (currentScrolly < lastScrolly) {
+                    header.classList.add('header-fix');
+                }
+                else {
+                    header.classList.remove('header-fix');
+                }
+                lastScrolly = currentScrolly;
+            })
+        })
+    </script>
+</body>
+
+</html>
